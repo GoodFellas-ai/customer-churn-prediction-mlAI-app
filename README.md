@@ -1,6 +1,7 @@
 # 📊 Customer Churn Prediction App
 ---
 
+
 ## 🚀 Overview
 
 This project predicts whether a customer is likely to churn using machine learning. It includes an end-to-end pipeline from data preprocessing to deployment.
